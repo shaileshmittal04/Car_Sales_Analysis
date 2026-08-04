@@ -1,0 +1,201 @@
+Sale_id,Customer_name,Age,Gender,Marital_Status,Occupation,Annual_Income,City,Brand,Model,Car_color,Price,Discount,Final_price,Sales_person,Payment,Rating,Purchase_date
+1,"Ananya Kumar",48,Female,Married,"Marketing Manager",1173748,Mumbai,Mahindra,Scorpio,"Cosmic Blue",1847853,240220,1607633,Neha,UPI,3.5,2020-10-06
+2,"Rahul Patel",40,Male,Married,"Chartered Accountant",1198612,Jaipur,Toyota,Corolla,Purple,2943808,176628,2767180,Karan,Loan,5,2025-06-23
+3,"Aditya Kapoor",56,Male,Married,"Marketing Manager",741092,Gurugram,Tata,Nexon,Yellow,797152,95658,701494,Neha,UPI,3.3,2024-02-06
+4,"Sneha Singh",27,Female,Single,"Business Owner",2119316,Mumbai,Tata,Harrier,Silver,1850892,203598,1647294,Amit,Card,4.1,2024-01-26
+5,"Vivaan Sharma",50,Male,Married,Doctor,3834144,Noida,Tata,Nexon,"Charcoal Gray",2333223,46664,2286559,Karan,UPI,3.9,2021-01-18
+6,"Rohan Joshi",53,Male,Single,"Software Engineer",1514848,Mumbai,Tata,Harrier,Orange,3404251,68085,3336166,Neha,Loan,4.1,2020-01-13
+7,"Ananya Gupta",27,Female,Single,"Sales Executive",588592,Gurugram,Hyundai,Creta,"Metallic Black",2066547,247985,1818562,Karan,Cash,3.2,2024-01-07
+9,"Rahul Gupta",53,Male,Single,Lawyer,2270321,Jaipur,Tata,Harrier,"Urban Gray",2850921,199564,2651357,Amit,Card,4,2025-12-30
+10,"Priya Patel",47,Female,Married,"Business Owner",3634392,Jaipur,Hyundai,i20,"Phoenix Orange",1571493,235723,1335770,Priya,Loan,3.7,2023-12-06
+11,"Rohan Mehta",46,Male,Married,"Chartered Accountant",3262572,Delhi,Mahindra,XUV700,"Desert Sand",2223562,200120,2023442,Amit,Cash,4.2,2021-08-30
+12,"Rahul Sharma",50,Male,Single,"Software Engineer",2082103,Pune,Honda,Civic,"Meteor Gray",3428523,102855,3325668,Amit,Loan,4.4,2023-07-09
+13,"Karan Mehta",29,Male,Married,Student,312872,Gurugram,Toyota,Corolla,Brown,2618102,104724,2513378,Priya,Cash,3.3,2025-08-12
+14,"Rohan Kapoor",25,Male,Married,"Sales Executive",886865,Noida,Honda,Civic,Gray,1537943,92276,1445667,Neha,Loan,4.7,2023-07-09
+16,"Vivaan Joshi",49,Male,Married,Lawyer,1901216,Noida,Tata,Harrier,"Jet Black",970945,145641,825304,Priya,UPI,3.5,2020-10-01
+17,"Ananya Gupta",31,Female,Single,Student,274297,Delhi,Honda,Civic,Copper,3301409,99042,3202367,Amit,Cash,4.7,2020-03-12
+18,"Ishita Mehta",51,Male,Single,"Marketing Manager",759639,Noida,Toyota,Camry,"Snow White",2875942,287594,2588348,Karan,Loan,3.7,2025-09-19
+19,"Ananya Joshi",34,Female,Single,Teacher,553222,Noida,Toyota,Camry,"Aqua Blue",768067,92168,675899,Rahul,Card,4.4,2020-01-06
+20,"Priya Patel",25,Female,Single,"Government Employee",1294872,Pune,Honda,Civic,Red,1672827,167282,1505545,Karan,Loan,4.6,2023-12-02
+21,"Vivaan Kumar",60,Male,Married,"Bank Employee",850870,Delhi,Tata,Nexon,"Cherry Red",1160947,174142,986805,Amit,UPI,4.7,2025-07-22
+22,"Rohan Kumar",34,Male,Single,"Sales Executive",421047,Noida,Toyota,Corolla,Red,1733247,51997,1681250,Amit,Cash,3.8,2022-01-10
+23,"Ishita Sharma",40,Male,Single,"Government Employee",1177591,Noida,Toyota,Corolla,Black,2017617,302642,1714975,Neha,UPI,3.1,2020-06-18
+24,"Aditya Joshi",30,Male,Married,"Chartered Accountant",3419954,Pune,Tata,Harrier,"Forest Green",3173295,412528,2760767,Priya,Loan,4.6,2023-03-28
+25,"Aditya Verma",56,Male,Married,"Business Owner",3742294,Gurugram,Honda,City,"Diamond White",2560063,76801,2483262,Priya,Cash,3.7,2020-10-20
+26,"Karan Kapoor",45,Male,Single,Student,180164,Mumbai,Hyundai,i20,"Snow White",1348329,40449,1307880,Neha,Loan,5,2021-04-19
+27,"Aditya Kumar",51,Male,Single,"Self Employed",1727662,Gurugram,Tata,Harrier,"Sky Blue",680806,74888,605918,Amit,Loan,4.3,2024-02-01
+28,"Aarav Kapoor",24,Male,Single,Student,125004,Gurugram,Toyota,Corolla,Orange,2513604,326768,2186836,Amit,UPI,3.4,2022-07-14
+29,"Ananya Gupta",54,Female,Single,"Self Employed",2138410,Pune,Tata,Nexon,Gray,2202725,154190,2048535,Neha,Loan,4,2020-06-01
+30,"Sneha Gupta",46,Female,Married,"Self Employed",890731,Mumbai,Honda,City,Brown,927226,27816,899410,Priya,UPI,4.4,2021-06-25
+31,"Arjun Singh",49,Male,Married,Student,257453,Delhi,Toyota,Camry,Mocha,509731,10194,499537,Karan,Loan,3.2,2026-02-26
+32,"Ananya Singh",35,Female,Married,"Software Engineer",1356202,Mumbai,Hyundai,i20,"Chocolate Brown",2627925,105117,2522808,Karan,UPI,4.9,2025-05-05
+33,"Aarav Kapoor",47,Male,Married,"Business Owner",2671444,Jaipur,Tata,Harrier,"Jet Black",1490330,223549,1266781,Neha,Cash,4.3,2021-04-01
+34,"Arjun Verma",40,Male,Married,"Business Owner",3221998,Mumbai,Mahindra,Scorpio,Gold,3257628,97728,3159900,Amit,Cash,3.8,2024-03-17
+35,"Neha Mehta",56,Female,Single,"Government Employee",1452696,Delhi,Mahindra,Scorpio,"Gloss Black",2784829,139241,2645588,Priya,UPI,4,2023-04-22
+36,"Sneha Patel",22,Female,Single,"Government Employee",863184,Gurugram,Tata,Nexon,"Wine Red",2797341,111893,2685448,Neha,Card,3.6,2023-11-27
+37,"Rohan Patel",31,Male,Single,"Software Engineer",2453155,Mumbai,Hyundai,Creta,"Meteor Gray",1203220,132354,1070866,Amit,Cash,4.5,2022-08-10
+38,"Aditya Kapoor",30,Male,Single,"Government Employee",1079039,Gurugram,Mahindra,Scorpio,"Pearl Silver",2131092,106554,2024538,Neha,Card,4.8,2021-04-26
+39,"Neha Verma",46,Female,Single,"Bank Employee",1117494,Delhi,Tata,Harrier,"Charcoal Gray",870310,17406,852904,Rahul,UPI,4.8,2025-10-09
+40,"Rahul Gupta",60,Male,Married,Doctor,1699643,Mumbai,Mahindra,Scorpio,Mocha,2920430,58408,2862022,Priya,Card,4.2,2023-11-28
+41,"Sneha Kapoor",43,Female,Married,"Marketing Manager",1406380,Noida,Tata,Harrier,"Wine Red",3203503,480525,2722978,Neha,Loan,4.1,2022-03-23
+42,"Ananya Mehta",32,Female,Married,"Self Employed",2430771,Jaipur,Honda,Civic,"Matte Black",1139631,148152,991479,Priya,Card,3.9,2026-05-24
+43,"Ananya Verma",47,Female,Single,"Marketing Manager",846872,Gurugram,Toyota,Camry,"Pearl Silver",2256013,203041,2052972,Neha,Cash,4.4,2024-04-22
+44,"Karan Joshi",56,Male,Single,"Government Employee",1280870,Gurugram,Honda,City,"Racing Blue",1476533,29530,1447003,Amit,Cash,3.8,2022-05-10
+45,"Ishita Kapoor",30,Male,Married,Lawyer,1239436,Noida,Hyundai,Creta,"Meteor Gray",696785,76646,620139,Karan,Loan,3.7,2025-11-07
+46,"Aarav Kapoor",57,Male,Married,"Software Engineer",1278980,Jaipur,Honda,Civic,"Urban Gray",1805164,252722,1552442,Rahul,Loan,4,2021-03-14
+48,"Rohan Malhotra",45,Male,Married,Lawyer,2178856,Delhi,Mahindra,XUV700,"Volcanic Red",890147,53408,836739,Karan,UPI,3.7,2022-06-09
+49,"Rahul Joshi",54,Male,Married,"Software Engineer",1550242,Pune,Toyota,Corolla,Gold,887950,106554,781396,Karan,UPI,4.3,2021-08-05
+50,"Ishita Singh",50,Male,Married,"Sales Executive",899554,Gurugram,Mahindra,XUV700,Gray,1134916,79444,1055472,Neha,Cash,5,2020-08-30
+51,"Sneha Gupta",28,Female,Married,"Business Owner",2708200,Mumbai,Tata,Nexon,Camel,577582,34654,542928,Neha,Card,4.7,2025-07-12
+52,"Aditya Mehta",53,Male,Married,Teacher,878384,Delhi,Honda,Civic,"Glacier Silver",3324782,66495,3258287,Priya,Card,4.2,2024-08-28
+53,"Sneha Patel",28,Female,Married,Teacher,586433,Mumbai,Tata,Harrier,Purple,975623,87806,887817,Amit,UPI,4.3,2026-09-14
+54,"Karan Sharma",52,Male,Single,"Chartered Accountant",926859,Jaipur,Honda,Civic,"Slate Gray",1725055,69002,1656053,Neha,Card,4.6,2025-07-21
+55,"Aditya Kumar",56,Male,Married,Lawyer,902427,Delhi,Mahindra,XUV700,"Aqua Blue",1820060,145604,1674456,Rahul,Card,4.7,2020-08-28
+56,"Karan Malhotra",29,Male,Single,"Government Employee",516318,Pune,Toyota,Corolla,"Wine Red",2322203,255442,2066761,Amit,Cash,4.8,2020-08-18
+57,"Rahul Mehta",37,Male,Married,"Sales Executive",422660,Noida,Mahindra,XUV700,"Wine Red",964562,28936,935626,Rahul,Card,3.8,2021-03-05
+58,"Aarav Sharma",41,Male,Married,"Self Employed",1552332,Mumbai,Honda,Civic,"Aqua Blue",3280932,98427,3182505,Amit,Loan,4.4,2023-12-28
+59,"Rahul Verma",24,Male,Single,"Self Employed",669958,Noida,Tata,Nexon,Green,2104018,252482,1851536,Priya,UPI,4.4,2022-06-06
+60,"Rohan Verma",60,Male,Married,"Government Employee",1459945,Delhi,Hyundai,i20,"Volcanic Red",1931064,135174,1795890,Rahul,Loan,3.5,2020-03-06
+61,"Aditya Patel",51,Male,Single,"Self Employed",1885757,Jaipur,Mahindra,Scorpio,"Racing Red",601948,84272,517676,Rahul,Cash,4.8,2020-08-07
+62,"Aditya Malhotra",26,Male,Single,"Software Engineer",886272,Noida,Hyundai,i20,Copper,2408876,48177,2360699,Amit,UPI,4.4,2022-06-18
+63,"Aditya Joshi",31,Male,Married,"Government Employee",1281053,Gurugram,Honda,Civic,"Gloss Black",1645171,164517,1480654,Karan,Card,3.8,2023-07-09
+64,"Neha Patel",53,Female,Single,"Self Employed",1989445,Mumbai,Tata,Nexon,"Royal Blue",3094732,92841,3001891,Karan,Cash,3.3,2023-03-19
+65,"Sneha Malhotra",24,Female,Married,"Software Engineer",2391720,Noida,Toyota,Corolla,"Phoenix Orange",2464059,320327,2143732,Amit,Card,3,2025-07-01
+66,"Vivaan Gupta",55,Male,Single,"Bank Employee",755827,Noida,Honda,Civic,Khaki,1314480,184027,1130453,Priya,Card,4.6,2023-11-10
+67,"Rahul Kumar",39,Male,Married,Student,294650,Noida,Hyundai,i20,"Jet Black",2292546,206329,2086217,Neha,UPI,4.2,2022-10-20
+68,"Aditya Patel",28,Male,Single,"Government Employee",1357168,Mumbai,Honda,City,"Royal Blue",2881516,115260,2766256,Neha,UPI,4.8,2022-06-08
+69,"Aditya Malhotra",47,Male,Married,Lawyer,1751238,Gurugram,Honda,Civic,"Forest Green",1248266,37447,1210819,Rahul,Loan,5,2023-10-09
+70,"Aarav Kumar",33,Male,Married,"Bank Employee",1024050,Delhi,Honda,Civic,"Metallic Silver",2393053,47861,2345192,Priya,Card,4.1,2024-07-21
+71,"Sneha Gupta",36,Female,Single,"Self Employed",1876356,Gurugram,Toyota,Camry,"Forest Green",3108610,466291,2642319,Amit,Loan,4.4,2024-06-16
+72,"Arjun Patel",30,Male,Married,"Software Engineer",2449429,Jaipur,Honda,Civic,Orange,1417256,42517,1374739,Priya,Card,3.1,2021-08-16
+73,"Rahul Mehta",45,Male,Married,"Self Employed",972507,Mumbai,Tata,Harrier,"Midnight Blue",3453045,483426,2969619,Priya,Cash,4.3,2021-10-02
+74,"Sneha Verma",23,Female,Single,"Government Employee",1153869,Pune,Hyundai,Creta,"Forest Green",1295908,90713,1205195,Amit,Card,3.8,2023-11-23
+75,"Neha Kapoor",46,Female,Married,"Sales Executive",638079,Delhi,Tata,Harrier,"Snow White",2640620,290468,2350152,Amit,Loan,4.2,2020-03-20
+76,"Karan Verma",44,Male,Single,"Self Employed",1410944,Gurugram,Hyundai,i20,Khaki,2871810,86154,2785656,Priya,Card,4,2023-05-25
+77,"Ananya Malhotra",46,Female,Married,"Marketing Manager",1291818,Pune,Honda,Civic,Turquoise,941933,37677,904256,Rahul,Loan,4.8,2022-04-30
+78,"Rahul Gupta",28,Male,Married,Doctor,2449787,Pune,Mahindra,Scorpio,Silver,835408,25062,810346,Neha,Cash,3.7,2021-06-16
+79,"Ananya Kapoor",47,Female,Married,Student,275579,Noida,Mahindra,XUV700,"Matte Black",1449010,57960,1391050,Neha,UPI,3.9,2020-04-19
+80,"Aarav Kapoor",46,Male,Single,Lawyer,2278411,Gurugram,Honda,Civic,"Chocolate Brown",1566238,156623,1409615,Rahul,Loan,3.4,2024-02-15
+81,"Rohan Kapoor",24,Male,Married,"Self Employed",1875535,Jaipur,Toyota,Camry,"Ruby Red",1254808,188221,1066587,Karan,Cash,4.8,2025-09-24
+82,"Sneha Gupta",36,Female,Married,Lawyer,2569195,Mumbai,Tata,Harrier,Turquoise,1008394,50419,957975,Amit,Card,3.4,2022-04-15
+84,"Ishita Joshi",28,Male,Married,"Sales Executive",577020,Gurugram,Tata,Harrier,"Pearl White",2268126,68043,2200083,Amit,Loan,4.7,2021-03-28
+85,"Aarav Mehta",27,Male,Single,"Bank Employee",1035535,Delhi,Hyundai,i20,Bronze,1059822,52991,1006831,Neha,Card,3.7,2026-04-29
+86,"Priya Joshi",54,Female,Single,Doctor,2088943,Noida,Tata,Harrier,"Matte Black",700021,77002,623019,Amit,Card,3.3,2026-12-04
+87,"Ishita Verma",42,Male,Married,Doctor,1887991,Gurugram,Tata,Nexon,Pink,1676395,184403,1491992,Neha,Card,3.2,2021-08-24
+88,"Sneha Kumar",50,Female,Married,Doctor,3842513,Delhi,Toyota,Camry,"British Racing Green",3040129,456019,2584110,Rahul,Card,4.2,2021-06-15
+89,"Sneha Kumar",28,Female,Married,"Bank Employee",791673,Noida,Toyota,Corolla,Pink,2739642,191774,2547868,Rahul,Card,4.3,2022-05-04
+90,"Ananya Kapoor",29,Female,Married,"Marketing Manager",727859,Gurugram,Hyundai,Creta,"Storm Blue",557691,50192,507499,Amit,Card,3.9,2020-04-30
+91,"Rohan Gupta",28,Male,Single,"Software Engineer",2315459,Gurugram,Mahindra,XUV700,"Racing Red",1539778,215568,1324210,Karan,Cash,4.2,2021-08-20
+92,"Ananya Joshi",29,Female,Married,"Marketing Manager",1441923,Pune,Tata,Harrier,"Navy Blue",2575921,309110,2266811,Neha,Card,4.6,2020-03-09
+93,"Aarav Kapoor",50,Male,Married,Teacher,658877,Mumbai,Honda,City,Mocha,546750,21870,524880,Rahul,Cash,3.3,2023-01-10
+94,"Ishita Kapoor",55,Male,Married,"Marketing Manager",1312885,Mumbai,Toyota,Camry,"Sky Blue",1527932,183351,1344581,Priya,Loan,4.8,2020-07-29
+95,"Neha Malhotra",43,Female,Married,Doctor,2932950,Delhi,Toyota,Corolla,"Storm Blue",1991991,159359,1832632,Rahul,Card,3.1,2020-10-19
+96,"Sneha Kapoor",30,Female,Married,"Bank Employee",884207,Mumbai,Mahindra,XUV700,"Meteor Gray",3199659,223976,2975683,Rahul,Cash,3.4,2022-04-10
+97,"Rahul Gupta",30,Male,Married,Teacher,764200,Gurugram,Mahindra,XUV700,Gold,1043915,83513,960402,Amit,Loan,4.2,2021-12-18
+98,"Vivaan Sharma",53,Male,Single,"Business Owner",1204736,Mumbai,Tata,Harrier,"Cosmic Blue",3274762,65495,3209267,Rahul,UPI,4,2023-01-02
+99,"Sneha Mehta",31,Female,Married,"Business Owner",3258493,Noida,Honda,Civic,"Cherry Red",2306218,138373,2167845,Amit,Cash,4.3,2022-02-17
+100,"Priya Mehta",27,Female,Single,Student,227846,Jaipur,Honda,Civic,Turquoise,3158818,63176,3095642,Neha,Loan,3.6,2021-08-22
+101,"Aditya Kumar",39,Male,Married,Teacher,705769,Noida,Toyota,Corolla,"Storm Blue",1899447,151955,1747492,Amit,Loan,5,2021-10-22
+102,"Rohan Joshi",24,Male,Single,"Chartered Accountant",2947297,Noida,Hyundai,Creta,"Graphite Gray",2891482,231318,2660164,Neha,Loan,4.1,2024-02-13
+103,"Arjun Kapoor",29,Male,Married,"Sales Executive",410252,Delhi,Honda,Civic,Blue,1663832,133106,1530726,Karan,UPI,4.6,2021-03-06
+104,"Arjun Gupta",33,Male,Single,"Software Engineer",1372977,Pune,Mahindra,Scorpio,"Ruby Red",1186757,178013,1008744,Neha,Cash,3.4,2020-07-15
+105,"Rahul Gupta",33,Male,Married,"Bank Employee",664712,Noida,Hyundai,Creta,"Metallic Black",610542,79370,531172,Rahul,Card,3.8,2026-02-22
+106,"Priya Verma",24,Female,Single,"Bank Employee",546322,Noida,Honda,Civic,"Wine Red",1979935,98996,1880939,Rahul,UPI,4.4,2021-02-14
+107,"Ishita Malhotra",47,Male,Married,Doctor,3187740,Jaipur,Tata,Harrier,"Sky Blue",3334423,266753,3067670,Rahul,Cash,3.8,2021-03-07
+108,"Priya Joshi",50,Female,Married,"Bank Employee",655736,Jaipur,Hyundai,i20,"Wine Red",3390145,406817,2983328,Neha,Card,3.8,2022-07-16
+109,"Rohan Joshi",55,Male,Married,Lawyer,2586993,Gurugram,Hyundai,i20,"Storm Blue",3317442,431267,2886175,Rahul,Cash,4.7,2022-02-23
+110,"Rohan Kumar",50,Male,Married,"Chartered Accountant",1964719,Delhi,Mahindra,XUV700,"Navy Blue",1870455,261863,1608592,Karan,Cash,3.7,2023-02-15
+111,"Sneha Kapoor",39,Female,Married,"Self Employed",751833,Mumbai,Mahindra,Scorpio,"Storm Blue",2784567,222765,2561802,Priya,Cash,3.8,2022-03-10
+112,"Rahul Mehta",46,Male,Single,Teacher,568150,Delhi,Mahindra,XUV700,"Gloss Black",579572,69548,510024,Neha,Loan,4,2021-07-24
+113,"Priya Gupta",47,Female,Married,Lawyer,1535141,Mumbai,Honda,Civic,Purple,1420279,127825,1292454,Rahul,UPI,3.3,2021-03-31
+114,"Vivaan Malhotra",26,Male,Single,"Chartered Accountant",1554828,Gurugram,Hyundai,i20,Silver,2439879,48797,2391082,Rahul,Loan,3.2,2021-07-20
+115,"Priya Patel",23,Female,Single,"Software Engineer",2258108,Mumbai,Honda,City,Platinum,699144,97880,601264,Priya,UPI,3.3,2024-01-06
+116,"Rahul Sharma",52,Male,Married,Teacher,536797,Mumbai,Hyundai,i20,"Glacier Silver",2889153,433372,2455781,Neha,UPI,3.4,2021-06-05
+117,"Ishita Singh",33,Male,Married,"Sales Executive",446510,Delhi,Toyota,Camry,Titanium,1773507,53205,1720302,Amit,Loan,4.1,2022-02-02
+118,"Ananya Patel",50,Female,Married,Teacher,585309,Pune,Hyundai,Creta,"Cherry Red",1050592,21011,1029581,Karan,Loan,4.4,2026-03-03
+119,"Neha Mehta",32,Female,Married,"Marketing Manager",750820,Delhi,Honda,Civic,White,1917679,38353,1879326,Karan,Card,3.4,2023-07-30
+120,"Karan Patel",59,Male,Married,"Marketing Manager",1574332,Gurugram,Toyota,Camry,Pink,1035968,82877,953091,Neha,Loan,3.1,2026-05-17
+121,"Ishita Patel",41,Male,Single,Teacher,510169,Noida,Toyota,Camry,Titanium,1941673,233000,1708673,Rahul,Loan,4.6,2020-02-26
+122,"Vivaan Sharma",53,Male,Married,"Sales Executive",701950,Mumbai,Honda,Civic,Mocha,2346899,140813,2206086,Neha,UPI,3.7,2022-08-22
+123,"Aditya Sharma",48,Male,Single,"Self Employed",1044755,Gurugram,Hyundai,i20,Cream,2124082,212408,1911674,Amit,Loan,4.3,2025-09-27
+124,"Sneha Kumar",33,Female,Single,"Government Employee",1205183,Gurugram,Honda,Civic,"Chocolate Brown",604429,18132,586297,Rahul,UPI,4.2,2026-10-14
+125,"Rahul Verma",50,Male,Single,"Marketing Manager",1580830,Pune,Hyundai,Creta,"Emerald Green",509056,71267,437789,Amit,Cash,4.1,2022-09-16
+126,"Ishita Kapoor",51,Male,Married,Teacher,421549,Gurugram,Mahindra,Scorpio,"Slate Gray",1164828,23296,1141532,Neha,UPI,3.1,2020-03-10
+127,"Priya Joshi",25,Female,Married,"Chartered Accountant",2018072,Pune,Hyundai,i20,"Urban Gray",1608077,96484,1511593,Neha,Cash,3.1,2026-10-26
+128,"Sneha Malhotra",23,Female,Single,Student,294804,Pune,Tata,Nexon,"Jet Black",718073,21542,696531,Amit,Cash,4.4,2025-07-12
+129,"Aarav Patel",41,Male,Single,"Software Engineer",895638,Gurugram,Hyundai,i20,"Storm Blue",1297856,142764,1155092,Neha,Card,4.6,2020-03-12
+130,"Sneha Mehta",42,Female,Married,"Sales Executive",539703,Jaipur,Tata,Harrier,Green,1979352,237522,1741830,Amit,Loan,5,2025-05-18
+131,"Neha Kapoor",38,Female,Single,"Self Employed",1050913,Pune,Toyota,Camry,"Pearl Silver",1481891,29637,1452254,Priya,Loan,5,2025-04-27
+132,"Neha Joshi",33,Female,Married,"Marketing Manager",1204093,Gurugram,Toyota,Camry,Silver,2625951,78778,2547173,Priya,Loan,3,2023-06-18
+133,"Rohan Gupta",44,Male,Married,"Software Engineer",750259,Jaipur,Mahindra,Scorpio,"Emerald Green",3013176,421844,2591332,Neha,Loan,4.6,2021-05-07
+134,"Ishita Mehta",43,Male,Married,"Self Employed",2243817,Pune,Honda,Civic,"Aqua Blue",2902463,174147,2728316,Rahul,Cash,4.4,2023-05-10
+135,"Ananya Joshi",26,Female,Single,Doctor,3751701,Delhi,Mahindra,Scorpio,"Sky Blue",1979301,277102,1702199,Priya,Loan,4.6,2025-09-23
+136,"Ananya Mehta",35,Female,Married,"Business Owner",4868226,Jaipur,Mahindra,XUV700,"Arctic White",643547,45048,598499,Karan,UPI,3.9,2024-07-31
+137,"Aditya Verma",51,Male,Single,Teacher,520235,Jaipur,Hyundai,i20,Turquoise,3364390,100931,3263459,Neha,Loan,4.9,2025-09-20
+138,"Aarav Kumar",32,Male,Married,"Sales Executive",540000,Noida,Tata,Harrier,"Aqua Blue",3346049,267683,3078366,Amit,Card,4.7,2020-11-10
+139,"Rahul Patel",53,Male,Married,Doctor,3553788,Delhi,Honda,Civic,Green,2275516,295817,1979699,Amit,UPI,4,2021-02-23
+140,"Priya Singh",36,Female,Married,Doctor,3071798,Mumbai,Tata,Nexon,"Wine Red",886031,17720,868311,Priya,UPI,3.9,2023-02-24
+141,"Rohan Kapoor",60,Male,Married,"Government Employee",519812,Gurugram,Tata,Harrier,White,2246186,269542,1976644,Priya,Cash,3.1,2025-04-24
+142,"Rohan Singh",29,Male,Married,"Government Employee",652853,Mumbai,Toyota,Camry,Red,2889770,86693,2803077,Priya,Loan,3.2,2023-02-10
+143,"Arjun Mehta",39,Male,Married,"Government Employee",1465734,Noida,Honda,Civic,"British Racing Green",1565418,125233,1440185,Karan,Loan,3.6,2026-08-13
+144,"Rohan Joshi",30,Male,Married,Lawyer,2737784,Delhi,Honda,City,"Slate Gray",2655770,185903,2469867,Neha,Loan,4.5,2022-10-05
+145,"Priya Mehta",31,Female,Married,"Software Engineer",2436747,Mumbai,Honda,Civic,"Metallic Black",2606804,364952,2241852,Karan,Cash,4.6,2020-12-11
+147,"Sneha Joshi",35,Female,Single,"Bank Employee",972104,Delhi,Mahindra,XUV700,"Meteor Gray",978609,19572,959037,Karan,UPI,3.2,2023-06-14
+148,"Vivaan Mehta",33,Male,Married,"Sales Executive",892479,Mumbai,Honda,Civic,"Charcoal Gray",1228229,85976,1142253,Priya,Loan,3.5,2020-06-02
+149,"Rohan Verma",46,Male,Single,Teacher,847248,Gurugram,Honda,City,"Emerald Green",1863837,93191,1770646,Amit,UPI,3.2,2025-09-30
+150,"Rahul Verma",36,Male,Married,Lawyer,2692371,Jaipur,Tata,Nexon,"Meteor Gray",2914574,262311,2652263,Priya,Cash,4.2,2026-06-24
+151,"Arjun Kapoor",38,Male,Married,Lawyer,2745640,Mumbai,Hyundai,i20,Silver,1661293,199355,1461938,Rahul,Cash,3.7,2021-02-26
+152,"Vivaan Joshi",59,Male,Married,Lawyer,924321,Gurugram,Toyota,Corolla,Titanium,3247129,324712,2922417,Neha,Loan,3.9,2020-05-06
+153,"Vivaan Singh",28,Male,Single,"Bank Employee",986744,Pune,Toyota,Camry,Orange,1309975,39299,1270676,Priya,Loan,4.7,2025-04-03
+154,"Rohan Gupta",54,Male,Married,"Marketing Manager",930195,Noida,Honda,City,Gold,2655948,345273,2310675,Neha,Loan,4.3,2024-03-28
+155,"Karan Kapoor",46,Male,Married,"Self Employed",1640777,Jaipur,Toyota,Camry,"Storm Blue",943186,66023,877163,Amit,Card,3.2,2025-06-07
+156,"Arjun Mehta",27,Male,Married,Doctor,2494289,Pune,Honda,City,"Desert Sand",1033601,134368,899233,Amit,Cash,4.4,2020-06-15
+157,"Karan Joshi",29,Male,Married,"Marketing Manager",1169041,Delhi,Tata,Harrier,"Pearl White",1725587,224326,1501261,Karan,UPI,3.8,2026-12-21
+158,"Ananya Kumar",56,Female,Married,"Chartered Accountant",942237,Gurugram,Mahindra,XUV700,Titanium,2892596,144629,2747967,Neha,Cash,4.9,2025-07-02
+159,"Rohan Patel",30,Male,Single,Doctor,3948503,Jaipur,Tata,Harrier,"Cosmic Blue",1491804,119344,1372460,Priya,Card,3.2,2026-08-05
+160,"Ananya Kumar",23,Female,Single,"Sales Executive",751584,Gurugram,Honda,City,"Racing Red",2893145,433971,2459174,Priya,Cash,3,2022-06-20
+161,"Priya Joshi",44,Female,Married,Teacher,489248,Noida,Tata,Harrier,Green,2984187,387944,2596243,Priya,Cash,3.5,2026-07-20
+162,"Vivaan Joshi",24,Male,Single,"Chartered Accountant",1167917,Pune,Tata,Nexon,"Arctic White",1131187,56559,1074628,Karan,Card,4.3,2024-05-12
+163,"Aditya Mehta",43,Male,Married,"Self Employed",1408471,Pune,Mahindra,Scorpio,Blue,785049,109906,675143,Rahul,Loan,3.2,2022-02-25
+164,"Vivaan Mehta",26,Male,Single,"Sales Executive",619246,Gurugram,Mahindra,Scorpio,Khaki,2147773,257732,1890041,Amit,UPI,3.6,2024-09-04
+165,"Rahul Kapoor",48,Male,Single,"Business Owner",1524682,Gurugram,Toyota,Corolla,Cyan,1876352,243925,1632427,Rahul,Cash,4.4,2022-12-06
+166,"Rahul Verma",43,Male,Single,"Marketing Manager",1562732,Delhi,Hyundai,i20,Gold,3228250,451955,2776295,Amit,UPI,4.9,2020-08-16
+167,"Neha Joshi",39,Female,Married,Doctor,3810502,Jaipur,Mahindra,XUV700,"Forest Green",1653672,99220,1554452,Priya,Cash,4.1,2021-04-30
+168,"Sneha Kapoor",36,Female,Married,"Software Engineer",1593893,Jaipur,Hyundai,Creta,"Snow White",2237373,290858,1946515,Amit,Cash,3.1,2024-10-08
+169,"Aditya Mehta",46,Male,Married,"Software Engineer",2292458,Mumbai,Mahindra,Scorpio,Mocha,1240902,24818,1216084,Neha,Card,3.6,2025-11-13
+171,"Sneha Mehta",52,Female,Married,"Bank Employee",1041789,Jaipur,Honda,Civic,"Emerald Green",2382556,142953,2239603,Amit,Card,3.3,2021-01-14
+172,"Ananya Patel",55,Female,Single,Doctor,3387672,Gurugram,Mahindra,Scorpio,"Matte Black",1837984,257317,1580667,Karan,UPI,4,2021-08-01
+173,"Ananya Patel",40,Female,Married,Doctor,2777327,Gurugram,Tata,Nexon,"Charcoal Gray",1062762,63765,998997,Priya,Card,4.3,2024-10-19
+174,"Ishita Joshi",37,Male,Married,Lawyer,2821441,Delhi,Hyundai,i20,Silver,1010433,20208,990225,Priya,UPI,3.9,2025-04-03
+175,"Vivaan Joshi",45,Male,Single,Teacher,400856,Noida,Mahindra,XUV700,"Storm Blue",3146418,188785,2957633,Karan,Card,3.5,2024-11-16
+176,"Ananya Joshi",39,Female,Married,"Bank Employee",1139854,Delhi,Honda,Civic,"Matte Black",1045749,31372,1014377,Neha,Loan,4.5,2021-08-15
+177,"Ishita Singh",25,Male,Single,"Government Employee",1326746,Pune,Hyundai,Creta,"Diamond White",2907445,232595,2674850,Rahul,Card,4.4,2020-06-22
+178,"Vivaan Mehta",49,Male,Married,"Sales Executive",752512,Noida,Honda,City,"Metallic Blue",1930311,289546,1640765,Amit,UPI,3.9,2024-07-02
+179,"Ishita Verma",26,Male,Married,"Sales Executive",468596,Jaipur,Tata,Nexon,"Meteor Gray",671765,60458,611307,Rahul,Cash,4.2,2020-02-05
+180,"Priya Joshi",36,Female,Single,"Government Employee",1398842,Noida,Hyundai,i20,"Metallic Black",984755,108323,876432,Rahul,Card,4.6,2020-12-23
+181,"Rahul Patel",40,Male,Married,"Chartered Accountant",2935365,Mumbai,Tata,Nexon,"Metallic Blue",1798176,143854,1654322,Priya,Card,5,2024-08-07
+182,"Rahul Kapoor",48,Male,Married,"Chartered Accountant",3422997,Noida,Mahindra,Scorpio,Khaki,805667,96680,708987,Rahul,Cash,4,2026-01-26
+183,"Ishita Joshi",58,Male,Married,"Sales Executive",776918,Mumbai,Honda,City,"Wine Red",1262479,151497,1110982,Rahul,Loan,4.6,2022-07-25
+184,"Karan Joshi",38,Male,Single,Doctor,2480939,Pune,Toyota,Corolla,"Emerald Green",3462872,311658,3151214,Karan,Card,3.6,2021-08-05
+185,"Sneha Mehta",33,Female,Married,"Chartered Accountant",2558828,Noida,Mahindra,Scorpio,"Arctic White",576905,17307,559598,Amit,Loan,3.7,2020-04-12
+186,"Vivaan Singh",33,Male,Married,Lawyer,2113261,Noida,Toyota,Camry,"Graphite Gray",1887157,264201,1622956,Priya,Cash,4.9,2023-08-17
+187,"Karan Sharma",37,Male,Married,"Business Owner",4921342,Delhi,Hyundai,Creta,Titanium,3373187,438514,2934673,Rahul,UPI,4.7,2023-04-14
+188,"Priya Joshi",57,Female,Married,"Software Engineer",1733410,Delhi,Tata,Harrier,Bronze,3016094,301609,2714485,Priya,Card,4.1,2025-07-18
+189,"Sneha Mehta",25,Female,Single,Student,113022,Gurugram,Mahindra,XUV700,Purple,3473338,69466,3403872,Priya,UPI,4,2023-11-17
+190,"Sneha Sharma",48,Female,Married,"Chartered Accountant",2576825,Pune,Toyota,Corolla,"Glacier Silver",3496346,419561,3076785,Priya,Cash,3.3,2022-10-03
+191,"Rohan Gupta",25,Male,Single,Student,374341,Mumbai,Tata,Nexon,Copper,1756071,228289,1527782,Priya,UPI,4.3,2022-02-23
+192,"Karan Mehta",31,Male,Single,"Bank Employee",654855,Jaipur,Toyota,Corolla,Red,2063338,268233,1795105,Amit,UPI,3.2,2022-06-22
+193,"Ishita Gupta",42,Male,Married,"Business Owner",4737303,Mumbai,Honda,City,Green,705121,63460,641661,Karan,UPI,3.9,2025-12-01
+194,"Aarav Sharma",51,Male,Single,"Bank Employee",641806,Pune,Mahindra,Scorpio,Mocha,670960,33548,637412,Karan,Loan,3.8,2021-03-03
+195,"Priya Malhotra",37,Female,Married,Doctor,1661890,Gurugram,Toyota,Corolla,Pink,2807309,112292,2695017,Karan,Loan,4.9,2022-02-07
+196,"Priya Gupta",47,Female,Married,Lawyer,949270,Mumbai,Tata,Nexon,"Phoenix Orange",1379399,165527,1213872,Amit,UPI,4.9,2020-01-04
+197,"Arjun Gupta",45,Male,Married,"Business Owner",2497976,Noida,Tata,Nexon,"Graphite Gray",875724,43786,831938,Karan,Loan,4.4,2020-09-25
+198,"Sneha Kapoor",23,Female,Single,"Chartered Accountant",2142523,Mumbai,Mahindra,Scorpio,"Phoenix Orange",745478,14909,730569,Amit,Loan,4.6,2023-08-25
+199,"Aarav Mehta",49,Male,Single,Doctor,1709119,Noida,Mahindra,Scorpio,"Forest Green",2298713,45974,2252739,Priya,Loan,3.2,2022-01-15
+200,"Neha Malhotra",36,Female,Married,Doctor,1565198,Pune,Hyundai,Creta,"Olive Green",1664761,149828,1514933,Priya,Card,4.9,2026-04-04
+201,"Aditya Mehta",46,Male,Married,"Sales Executive",394880,Gurugram,Toyota,Corolla,Champagne,3483327,104499,3378828,Karan,UPI,3.7,2024-03-02
+202,"Priya Kumar",43,Female,Single,"Software Engineer",1257201,Pune,Mahindra,Scorpio,Titanium,649421,97413,552008,Karan,Loan,3.1,2022-01-25
+203,"Sneha Kumar",32,Female,Married,"Marketing Manager",1493100,Mumbai,Honda,Civic,Black,3204069,384488,2819581,Karan,Loan,4.5,2024-11-01
+204,"Aarav Sharma",38,Male,Married,"Bank Employee",1173302,Gurugram,Mahindra,XUV700,"Volcanic Red",3457752,242042,3215710,Priya,Cash,3.6,2023-12-23
+205,"Karan Verma",47,Male,Married,"Software Engineer",1273155,Gurugram,Mahindra,XUV700,Silver,1756291,122940,1633351,Karan,Cash,4.2,2025-05-16
+206,"Rohan Kumar",37,Male,Married,Lawyer,1016914,Gurugram,Toyota,Camry,"Slate Gray",1606131,144551,1461580,Karan,Card,3.8,2020-12-09
